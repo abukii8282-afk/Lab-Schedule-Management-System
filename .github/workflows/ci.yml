@@ -16,6 +16,6 @@ jobs:
         run: pip install -r requirements.txt
       - run: pip install ruff
       - run: ruff check .
-      - if: hashFiles('src/manage.py') != ''
-        run: python src/manage.py test
+      - if: hashFiles('src/backend/manage.py') != ''
+        run: python src/backend/manage.py test
       - run: docker build .

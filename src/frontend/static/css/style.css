@@ -33,3 +33,10 @@ form { max-width: 320px; margin: 0 auto; text-align: left; }
 label { display: block; margin: 12px 0 4px; }
 input { width: 100%; padding: 10px; }
 button { margin-top: 12px; padding: 10px 20px; background: #1f4e79; color: white; border: none; }
+.filters { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+.filters input { flex: 1; min-width: 150px; }
+.filters button { margin-top: 0; }
+.table-box { overflow-x: auto; margin-top: 15px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background: #e8eef5; }

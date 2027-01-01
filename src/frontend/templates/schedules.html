@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Schedules{% endblock %}
+
+{% block content %}
+  <h2>Laboratory Schedules</h2>
+
+  <div class="filters">
+    <input type="text" placeholder="Course or instructor" />
+    <input type="text" placeholder="Laboratory" />
+    <input type="date" />
+    <button type="button">Search</button>
+  </div>
+
+  <div class="table-box">
+    <table>
+      <thead>
+        <tr><th>Date</th><th>Time</th><th>Course</th><th>Laboratory</th><th>Instructor</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Jan 4</td><td>08:30 - 10:30</td><td>Programming</td><td>Lab 1</td><td>Instructor A</td></tr>
+        <tr><td>Jan 4</td><td>10:30 - 12:30</td><td>Database</td><td>Lab 2</td><td>Instructor B</td></tr>
+      </tbody>
+    </table>
+  </div>
+{% endblock %}
